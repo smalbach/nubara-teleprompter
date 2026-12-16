@@ -18,7 +18,9 @@ func png(_ px: Int) -> Data {
     return rep.representation(using: .png, properties: [:])!
 }
 
-for size in [16, 32, 128, 256, 512] {
+// No 16/32 px versions: at those sizes the tile edge blurs and macOS puts the icon inside a
+// gray tile. Without them it scales down a larger one, which keeps the right shape.
+for size in [128, 256, 512] {
     try! png(size).write(to: iconset.appendingPathComponent("icon_\(size)x\(size).png"))
     try! png(size * 2).write(to: iconset.appendingPathComponent("icon_\(size)x\(size)@2x.png"))
 }
