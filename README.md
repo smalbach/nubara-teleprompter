@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="Assets/AppIcon.png" width="128" alt="Rumbo Teleprompter">
+  <img src="Assets/AppIcon.png" width="128" alt="Nubara Teleprompter">
 </p>
 
-<h1 align="center">Rumbo Teleprompter</h1>
+<h1 align="center">Nubara Teleprompter</h1>
 
 <p align="center">Teleprompter para macOS que sigue tu voz: el texto avanza solo mientras lees en voz alta.<br>
 Una de las herramientas de <a href="https://rumbojobs.com">Rumbo</a>.</p>

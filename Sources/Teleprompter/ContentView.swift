@@ -37,7 +37,7 @@ struct ContentView: View {
                     .resizable()
                     .interpolation(.high)
                     .frame(width: 44, height: 44)
-                Text("Rumbo Teleprompter").font(.title2.bold())
+                Text("Nubara Teleprompter").font(.title2.bold())
             }
             TextEditor(text: $text)
                 .font(.system(size: 16))
